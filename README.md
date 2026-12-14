@@ -1,4 +1,5 @@
 DesMCP is a Chrome extension that registers WebMCP tools on Desmos' Graphing Calculator.
+<br>See example graph [here](https://www.desmos.com/calculator/5muqbym0ux).
 
 ## How to use
 ### Chrome
